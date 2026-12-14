@@ -1,0 +1,6 @@
+{
+  "name": "KuadraX",
+  "description": "Aplikasi pembelajaran interaktif Matematika Kelas X SMA materi Fungsi Kuadrat untuk siswa SMAN 1 Balai Riam dengan maskot animasi, grafik parabola dinamis, latihan soal berskor, studi kasus HOTS, refleksi, dan kontrol durasi belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
