@@ -150,15 +150,21 @@ fun HomeScreen(
               verticalAlignment = Alignment.CenterVertically,
               horizontalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-              Image(
-                painter = painterResource(id = R.drawable.img_logo_sman1_balairiam),
-                contentDescription = "Logo SMAN 1 Balai Riam",
-                contentScale = ContentScale.Crop,
+              Box(
                 modifier = Modifier
-                  .size(42.dp)
-                  .clip(CircleShape)
-                  .background(Color.White),
-              )
+                  .size(46.dp)
+                  .clip(RoundedCornerShape(14.dp))
+                  .background(Color.White)
+                  .padding(4.dp),
+                contentAlignment = Alignment.Center,
+              ) {
+                Image(
+                  painter = painterResource(id = R.drawable.img_logo_sman1_balairiam),
+                  contentDescription = "Logo SMAN 1 Balai Riam",
+                  contentScale = ContentScale.Fit,
+                  modifier = Modifier.fillMaxSize(),
+                )
+              }
               Column {
                 Text(
                   text = "KuadraX • Kelas X SMA",

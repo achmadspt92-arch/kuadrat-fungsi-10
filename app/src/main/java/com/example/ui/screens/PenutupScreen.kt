@@ -224,10 +224,10 @@ fun PenutupScreen(
                 contentDescription = "Logo SMAN 1 Balai Riam",
                 contentScale = ContentScale.Fit,
                 modifier = Modifier
-                  .size(56.dp)
-                  .clip(CircleShape)
+                  .size(60.dp)
+                  .clip(RoundedCornerShape(14.dp))
                   .background(Color.White)
-                  .padding(4.dp),
+                  .padding(6.dp),
               )
               Column {
                 Row(

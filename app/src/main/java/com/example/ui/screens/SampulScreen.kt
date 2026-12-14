@@ -138,17 +138,17 @@ fun SampulScreen(
             ) {
               Box(
                 modifier = Modifier
-                  .size(104.dp)
-                  .clip(CircleShape)
+                  .size(112.dp)
+                  .clip(RoundedCornerShape(24.dp))
                   .background(Color.White)
-                  .padding(6.dp),
+                  .padding(10.dp),
                 contentAlignment = Alignment.Center,
               ) {
                 Image(
                   painter = painterResource(id = R.drawable.img_logo_sman1_balairiam),
                   contentDescription = "Logo Sekolah SMAN 1 Balai Riam",
                   contentScale = ContentScale.Fit,
-                  modifier = Modifier.fillMaxSize().clip(CircleShape),
+                  modifier = Modifier.fillMaxSize(),
                 )
               }
 
